@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+        <link rel="stylesheet" href="style.css">
+        <title>Interactive Map</title>
+    </head>
+
+    <body>
+        <section id="landing_page">
+            <div class="text_home">
+                <h1 id="home_header">Interactive Map</h1>
+                <h2 id="home_desc">Assignment 1.2 Practice Set: HTML, JavaScript, and CSS Activity</h2>
+                <button id="go_to_map" onclick="document.getElementById('map_section').scrollIntoView()">Map</button>
+            </div>
+        </section>
+
+    <section id="map_section">
+        <h2 id="map_title">Interactive Map</h2>
+        <div id="map_wrap">
+            <div id="map"></div>
+            <div id="info_card" class="hidden">
+                <button id="card_close">&times;</button>
+                <img id="card_img" src="" alt="">
+                <h3 id="card_name"></h3>
+                <p id="card_desc"></p>
+                <a id="card_link" href="#" target="_blank" rel="noopener">Photo and reviews: Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+        <footer id="site_footer">
+        <p id="footer_school">School: Technological Institute of the Philippines, Quezon City</p>
+        <div id="footer_row">
+            <div class="footer_col footer_left">
+                <p>Name: ISAIAH YACO JEPHI ANDRES</p>
+                <p>Section: IT22S5</p>
+            </div>
+            <div class="footer_col footer_mid">
+                <p>Group: 3</p>
+            </div>
+            <div class="footer_col footer_right">
+                <p>Members:</p>
+                <p>STEPHANIE ARELLANO</p>
+                <p>MAURICE RAPHAEL CAURES</p>
+                <p>JASON JUNIO</p>
+                <p>ALEKHINA CHLOE SAMSON</p>
+                <p>NASCHE GAEBRIELLE SANOY</p>
+            </div>
+        </div>
+        <p id="footer_pledge">Honor Pledge: “I affirm that I have not given or received any unauthorized help on this activity, and that
+        this work is my own.”
+        </p>
+    </footer>
+
+        <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
